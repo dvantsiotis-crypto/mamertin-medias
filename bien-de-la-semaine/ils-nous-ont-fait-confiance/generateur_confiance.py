@@ -4,10 +4,11 @@ import sys; sys.path.insert(0,'/home/claude/build')
 from bdslib import *
 from PIL import Image, ImageDraw, ImageFilter
 import os, shutil
-O="/home/claude/mamertin-medias/bien-de-la-semaine/ils-nous-ont-fait-confiance/"; os.makedirs(O,exist_ok=True)
+O="/home/claude/mamertin-medias/bien-de-la-semaine/ils-nous-ont-fait-confiance/"
+V="_v2"; os.makedirs(O,exist_ok=True)
 VENDUS=[(RET+"c16_facade.jpg",0.62,"Maison de ville","Fosses-la-Ville"),
         (RET+"c316_allee.jpg",0.55,"Maison de plain-pied","Le Roux")]
-CHIFFRES=[("31","biens vendus en 2026"),("48 jours","de délai moyen de vente")]
+CHIFFRES=[("33","biens vendus en 2026"),("46 jours","de délai moyen de vente")]
 
 def tag(d,x,y,s=28):
     f=pop(s); tw=d.textlength("VENDU",font=f)
