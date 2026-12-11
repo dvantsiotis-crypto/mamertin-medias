@@ -2,7 +2,7 @@
 Publication le jeudi à 18 h 30, pages Facebook et Instagram de Mamertin Immobilier. Avis Google 5 étoiles cités mot pour mot, prénom seul.
 
 ## PS3 — jeu. 4/2/2027 — reel 15 s (IG + FB)
-Fichier : Mamertin_reel_PS3_avis.mp4 (musique LOUD – Thoughts, à partir de 23,55 s)
+Fichier : Mamertin_reel_PS3_avis_v2.mp4 (musique : extrait du mix « L U X U R Y Deep House Vol. 2 » by Gentleman, à partir de 4 min 48 ; v1 = LOUD – Thoughts)
 Avis : Olivier 2020, Marie-Christine 2025, Maude 2025, Aurélie 2025
 
 Ce que nos clients écrivent sur Google, en 15 secondes.
