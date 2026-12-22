@@ -150,7 +150,7 @@ C = {
   retenir=["Vendre d'abord : vous connaissez votre budget.", "Acheter d'abord : prévoyez le temps de vendre.", "Avant de signer : estimation et avis de votre banque."],
   contact=("Vous changez de maison ?", E), question="Changer de maison : vous vendez ou vous achetez d'abord ?",
   phrase="Tout commence par savoir ce que vaut votre maison."),
- 13: dict(slug="visites-sans-offre", photo=("project-files/*5193Web.jpg", .42, .55, 1.12),
+ 13: dict(slug="visites-sans-offre", photo=("project-files/*5193Web.jpg", 1.0, 1.0, 1.385),
   slides=[("Beaucoup de visites,", "pas d'offre ?", "Il y a presque toujours une raison."),
           ("On vient visiter :", "l'annonce plaît", "C'est sur place que quelque chose coince."),
           ("La même remarque", "revient souvent ?", "Notez-la : c'est votre meilleure piste."),

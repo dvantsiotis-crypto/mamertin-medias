@@ -1,7 +1,7 @@
 # Conseils de Louis-Philippe N°12 à N°14 — version 2 (22/12/2026)
 
 Nouveaux sujets choisis par Daphné le 22/12/2026. Remplacent les anciens N°12 placards, N°13 lumière et N°14 annonce GSM, refusés (ne pas publier).
-Statut : à valider (visuels et textes) avant programmation. Aucun conseil juridique ou réglementaire.
+Statut : validés par Daphné le 22/12/2026, programmés. Aucun conseil juridique ou réglementaire.
 Facebook : même légende, « lien en bio » remplacé par « lien en commentaire » ; commentaire : « 👉 https://mamertin.be/estimation/ ».
 
 ## N°12 — Vendre d'abord ou acheter d'abord ? (lun. 10/5/2027, 18 h 30)
