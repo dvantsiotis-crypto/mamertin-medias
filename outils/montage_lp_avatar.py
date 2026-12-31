@@ -1,4 +1,4 @@
-# Montage d'une vidéo avatar LP : sous-titres, logo, mention IA, écran de fin, musique
+# Montage d'une vidéo avatar LP : sous-titres, logo, écran de fin, musique
 # usage : python3 montage_lp_avatar2.py avatar.mp4 logo.png musique.mp3 drop_s C3_v1.mp4 textes.json sortie.mp4
 # textes.json : {fin, blocs:[[debut, fin, [lignes], vert 0/1]]}
 import subprocess, sys, json
@@ -31,9 +31,6 @@ l = Image.open(LOGO).convert('RGBA').resize((200, 200), Image.LANCZOS)
 mk = Image.new('L', (800, 800)); ImageDraw.Draw(mk).ellipse((6, 6, 793, 793), fill=255)
 l.putalpha(mk.resize((200, 200), Image.LANCZOS))
 base.alpha_composite(l, (836, 232))
-d = ImageDraw.Draw(base); f = PM(28); t = "Vidéo réalisée avec un avatar IA"
-d.rounded_rectangle((92, 1544, 92 + f.getlength(t) + 40, 1596), 26, fill=(12, 44, 28, 170))
-d.text((112, 1551), t, font=f, fill='white')
 base.save('base.png')
 inp = ['-i', AV, '-i', C3, '-i', MUS, '-i', 'base.png']
 fc = f"[0:v]fps={F},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},tpad=stop_mode=clone:stop_duration=1,trim=0:{FIN},setpts=PTS-STARTPTS[v0];[v0][3:v]overlay[p0];"
